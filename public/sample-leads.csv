@@ -1,0 +1,49 @@
+lead_id,company,contact_name,job_title,source,budget,website_visits,days_since_activity,employees,converted
+L-2000,Northstar Foods,Anita Rao,Founder,Referral,180000,19,1,85,1
+L-2001,BluePeak Retail,Rohan Mehta,Operations Manager,Outbound,65000,4,17,120,0
+L-2002,Vertex Labs,Sana Khan,CTO,Demo Request,260000,27,0,55,1
+L-2003,GreenGrid Works,Dev Shah,Director,Inbound,140000,14,3,210,1
+L-2004,UrbanNest,Meera Iyer,Analyst,Cold Email,35000,2,30,45,0
+L-2005,Acme Exports,Vikram Sethi,Owner,Partner,220000,23,2,160,1
+L-2006,BrightCart,Priya Nair,Marketing Lead,Organic,70000,7,11,95,0
+L-2007,Orbit Services,Arjun Joshi,VP Sales,Inbound,190000,18,4,300,1
+L-2008,Silverline Tech,Nikita Bose,Manager,Outbound,50000,3,21,70,0
+L-2009,FreshRoute,Karan Malhotra,CEO,Referral,310000,31,0,130,1
+L-2010,Westbay Studio,Tina Dsouza,Designer,Social,28000,5,14,18,0
+L-2011,PrimeFlow,Rajiv Menon,Head of Operations,Demo Request,240000,21,1,240,1
+L-2100,Northstar Foods,Anita Rao,Founder,Referral,183500,20,2,85,1
+L-2101,BluePeak Retail,Rohan Mehta,Operations Manager,Outbound,68500,5,18,120,0
+L-2102,Vertex Labs,Sana Khan,CTO,Demo Request,263500,28,1,55,1
+L-2103,GreenGrid Works,Dev Shah,Director,Inbound,143500,15,4,210,1
+L-2104,UrbanNest,Meera Iyer,Analyst,Cold Email,38500,3,31,45,0
+L-2105,Acme Exports,Vikram Sethi,Owner,Partner,223500,24,3,160,1
+L-2106,BrightCart,Priya Nair,Marketing Lead,Organic,73500,8,12,95,0
+L-2107,Orbit Services,Arjun Joshi,VP Sales,Inbound,193500,19,5,300,1
+L-2108,Silverline Tech,Nikita Bose,Manager,Outbound,53500,4,22,70,0
+L-2109,FreshRoute,Karan Malhotra,CEO,Referral,313500,32,1,130,1
+L-2110,Westbay Studio,Tina Dsouza,Designer,Social,31500,6,15,18,0
+L-2111,PrimeFlow,Rajiv Menon,Head of Operations,Demo Request,243500,22,2,240,1
+L-2200,Northstar Foods,Anita Rao,Founder,Referral,187000,21,3,85,1
+L-2201,BluePeak Retail,Rohan Mehta,Operations Manager,Outbound,72000,6,19,120,0
+L-2202,Vertex Labs,Sana Khan,CTO,Demo Request,267000,29,2,55,1
+L-2203,GreenGrid Works,Dev Shah,Director,Inbound,147000,16,5,210,1
+L-2204,UrbanNest,Meera Iyer,Analyst,Cold Email,42000,4,32,45,0
+L-2205,Acme Exports,Vikram Sethi,Owner,Partner,227000,25,4,160,1
+L-2206,BrightCart,Priya Nair,Marketing Lead,Organic,77000,9,13,95,0
+L-2207,Orbit Services,Arjun Joshi,VP Sales,Inbound,197000,20,6,300,1
+L-2208,Silverline Tech,Nikita Bose,Manager,Outbound,57000,5,23,70,0
+L-2209,FreshRoute,Karan Malhotra,CEO,Referral,317000,33,2,130,1
+L-2210,Westbay Studio,Tina Dsouza,Designer,Social,35000,7,16,18,0
+L-2211,PrimeFlow,Rajiv Menon,Head of Operations,Demo Request,247000,23,3,240,1
+L-2300,Northstar Foods,Anita Rao,Founder,Referral,190500,19,4,85,1
+L-2301,BluePeak Retail,Rohan Mehta,Operations Manager,Outbound,75500,4,20,120,0
+L-2302,Vertex Labs,Sana Khan,CTO,Demo Request,270500,27,3,55,1
+L-2303,GreenGrid Works,Dev Shah,Director,Inbound,150500,14,6,210,1
+L-2304,UrbanNest,Meera Iyer,Analyst,Cold Email,45500,2,33,45,0
+L-2305,Acme Exports,Vikram Sethi,Owner,Partner,230500,23,5,160,1
+L-2306,BrightCart,Priya Nair,Marketing Lead,Organic,80500,7,14,95,0
+L-2307,Orbit Services,Arjun Joshi,VP Sales,Inbound,200500,18,7,300,1
+L-2308,Silverline Tech,Nikita Bose,Manager,Outbound,60500,3,24,70,0
+L-2309,FreshRoute,Karan Malhotra,CEO,Referral,320500,31,3,130,1
+L-2310,Westbay Studio,Tina Dsouza,Designer,Social,38500,5,17,18,0
+L-2311,PrimeFlow,Rajiv Menon,Head of Operations,Demo Request,250500,21,4,240,1
